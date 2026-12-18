@@ -33,7 +33,8 @@ We gave Claude 8 small coding jobs where the user wanted things they hadn't ment
 | | What the user wanted, in the code |
 |---|---|
 | Just asking | 60% |
-| The sentence | **94%** |
+| The sentence, typed | **94%** |
+| `/waiter`, installed | **91%** |
 | [grill-with-docs](https://github.com/mattpocock/skills), from a 350k-star repo | 84% |
 
 Before you screenshot that last row: one of our 8 jobs was badly written and cost grill-with-docs points it deserved. Leave that job out and it's 62%, 93% and 92%. Call it a tie.
